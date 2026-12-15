@@ -2,7 +2,7 @@
 
 Android controller downloads and future updates are hosted in this repository, separate from the Windows server releases.
 
-[Download Controller 0.8.23](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/tag/v0.8.23) · [Installation and migration](MOBILE-INSTRUCTIONS.md)
+[Download the latest Android controller](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/latest) · [Installation and migration](MOBILE-INSTRUCTIONS.md)
 
 ## Read before installing
 
@@ -10,11 +10,11 @@ Android controller downloads and future updates are hosted in this repository, s
 
 Stop the old server before starting the new one. Import the cache and an accessible guest-save backup into the new app, then verify the park before switching over. If your only save is trapped in the old app's private storage, keep using it until you can obtain a safe export; do not uninstall it.
 
-## Included in 0.8.23
+## Controller features
 
 - Indominus in the surface offer pool, following the existing schedule.
 - Guided guest-save import from an old folder or JSON, current-save checking and automatic backups. **MUST PLAY GAME ONCE FIRST TO GET DEVICE/SAVE ID.**
-- GitHub update checks, download progress, SHA-256 and signing-certificate verification, and Android-confirmed installation. Updates are never silently installed.
+- Startup update checks, download progress, SHA-256 and signing-certificate verification, and Android-confirmed installation.
 - Server setup help for same-Android localhost connections and Windows-hosted LDPlayer/phone connections, including firewall troubleshooting.
 
 The first installation is manual. Future versions of this new app can update in place using the same application ID and signing key. Its feed is [android-controller-update.json](android-controller-update.json).
