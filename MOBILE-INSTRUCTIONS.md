@@ -4,8 +4,8 @@
 
 1. Keep the old controller installed and preserve its data. Obtain a complete guest-save JSON backup before changing which server you play on. The new controller cannot read another app's private files.
 2. Close JPB and stop the old controller's server. Both apps use the same local ports and must not run their servers together.
-3. Download `JPB-Controller-v0.8.23.apk` from [release Assets](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/tag/v0.8.23). Install it through Android; allow installation from your download app if Android asks.
-4. Open **JPB DinoServer Controller (New)**. This has a separate app ID and separate storage. It does not replace the old app.
+3. Open the [latest Android controller release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/latest), expand **Assets**, and download the `DinoServer-Android-v*.apk` file. Install it through Android and allow installation from your download app if prompted.
+4. Open **DinoServer**. The current controller has separate storage from the legacy `org.jpb.dinoserver` app. Current controller releases install over `org.jpb.dinoserver.controller`.
 5. Import the Android cache ZIP or extracted cache folder using the controller's cache controls. You need a copy accessible through Android's file picker; the old app's private cache is not shared automatically.
 6. Use the matching JPB localhost game APK. Start this controller's server and wait for SERVER RUNNING, then open the game. No Termux, Python installation or Windows EXE is needed.
 
@@ -50,9 +50,9 @@ References: [Microsoft firewall guidance](https://support.microsoft.com/en-us/wi
 
 ## Future controller updates
 
-The new controller checks this repository automatically (at most once every six hours when opened), or through **Controller updates**. Download when offered, then close JPB and stop the server before verifying and installing. Android asks you to confirm installation and may ask you to allow installs from this controller. Updates require a matching app ID, newer version, valid checksum and the same signing key. They preserve this new app's storage during an in-place installation. Do not uninstall or clear storage between updates.
+Starting with **1.20.6**, the controller checks for updates at launch and downloads a required update before opening Park Control. Android asks you to confirm installation. If JPB or the server is running, close JPB, stop the server, then choose **Verify & install update**. Offline launches work when GitHub is unavailable.
 
-Automatic checks can be disabled in the Updates screen. The older controller does not receive this new app through its updater.
+On older releases of the current controller, use **Controller updates → Check for updates** once. If that updater cannot verify the download, install the APK from the latest release over your existing controller. In-place updates preserve your saves and cache. Keep the controller installed and its storage intact.
 
 ## Moving a guest save from Termux
 
