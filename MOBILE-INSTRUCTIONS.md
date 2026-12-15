@@ -3,7 +3,7 @@
 ## 1. Fresh setup for newcomers
 
 1. Open the [latest Android controller release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/latest). Under **Assets**, download the `DinoServer-Android-v*.apk` file and install it on the Android device or emulator where you’ll play.
-2. Install the matching **Jurassic Park Builder Localhost APK** on that same device or emulator.
+2. [Download Jurassic Park Builder Cache v2 APK](https://github.com/discordsussy12345-cpu/JPB-Android-Cache/releases/latest/download/JPB-Android-Localhost-Cache-V2.apk) and install it on that same device or emulator.
 3. Open **DinoServer → Import Cache Folder**. Use **Download cache from GitHub**, then **Verify & import downloaded cache**. If you already downloaded the Android cache ZIP, use the manual import option. Wait for **SUCCESS**.
 4. Return to **Park Control**, tap **Start Server**, and wait for **Server running**.
 5. Tap **Open Game**, then choose **Play as Guest**. Let the first game load finish.
@@ -19,12 +19,13 @@ If the in-app updater fails, install the APK from the [latest release](https://g
 ### Moving a guest save from Termux
 
 1. Close the game and stop the Termux server. Keep Termux and the original save until you’ve verified the imported park.
-2. In Termux, run these commands. Allow storage access if Android asks.
+2. In Termux, run `termux-setup-storage` and allow storage access if Android asks. Then run the command below to find the full path to your `guest_saves` folder.
 
    ```sh
-   termux-setup-storage
    find "$HOME" -type d -name guest_saves 2>/dev/null
    ```
+
+   If no folder appears, run `find "$HOME" -type f -name "D-*.json" 2>/dev/null` to find guest-save files and use the folder that contains them.
 
 3. Replace `/actual/path/to/guest_saves` with the path for the server you played on. This copies its saves into Android Downloads.
 
