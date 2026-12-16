@@ -41,6 +41,8 @@ If the in-app updater fails, install the APK from the [latest release](https://g
 
 ## 3. Diagnosing problems
 
+- **Season ended keeps appearing after a payout.** Update DinoServer to **1.20.8** or later, then reopen the game.
+
 - **Server won’t start:** Check that the cache import finished with **SUCCESS** and that only one DinoServer instance is running. Open **Server Tools & Help → Diagnostics** for the error.
 - **Game won’t connect:** Confirm that DinoServer says **Server running** and that the Localhost APK is on the same Android device or emulator.
 - **Quick connection test:** With DinoServer running, open `http://127.0.0.1:9943/status/2.0/` in the browser on that same device or emulator. A response confirms the local server is reachable. If JPB still disconnects, capture the exact game error and the controller diagnostics.
