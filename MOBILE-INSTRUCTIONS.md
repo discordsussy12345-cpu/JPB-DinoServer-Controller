@@ -2,7 +2,7 @@
 
 ## 1. Fresh setup for newcomers
 
-1. [Download DinoServer Android 1.20.10](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/download/v1.20.10/DinoServer-Android-v1.20.10.apk) and install it on the Android device or emulator where youâ€™ll play.
+1. [Download DinoServer Android 1.20.11](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/download/v1.20.11/DinoServer-Android-v1.20.11.apk) and install it on the Android device or emulator where youâ€™ll play.
 2. [Download Jurassic Park Builder Cache v2 APK](https://github.com/discordsussy12345-cpu/JPB-Android-Cache/releases/latest/download/JPB-Android-Localhost-Cache-V2.apk) and install it on that same device or emulator.
 3. Open **DinoServer â†’ Import Cache Folder**. Use **Download cache from GitHub**, then **Verify & import downloaded cache**. If you already downloaded the Android cache ZIP, use the manual import option. Wait for **SUCCESS**.
 4. Return to **Park Control**, tap **Start Server**, and wait for **Server running**.
@@ -10,7 +10,7 @@
 
 ## 2. Updating the app
 
-**DinoServer 1.20.10** — The 90% offers for Tyrannosaurus, Hybodus and Kaprosuchus refresh at 00:00 UTC each day from December 24 through 26. They end on December 27 at 00:00 UTC. Reopen JPB after the update. You can keep your existing game APK and cache.
+**DinoServer 1.20.11** — The 90% offers for Tyrannosaurus, Hybodus and Kaprosuchus refresh at 00:00 UTC on December 24 and 25. They end on December 26 at 00:00 UTC. Reopen JPB after the update. You can keep your existing game APK and cache.
 
 1. Close Jurassic Park Builder and stop DinoServer before installing an update.
 2. Open DinoServer. From version **1.20.6** onward, the controller checks for updates at launch and starts the download automatically. On older versions of the current controller, open **Controller updates â†’ Check for updates**.
