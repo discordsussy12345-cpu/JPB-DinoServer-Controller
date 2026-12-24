@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "org.jpb.dinoserver.controller",
-  "versionName": "1.20.10",
-  "versionCode": 71,
-  "size": 126362815,
-  "sha256": "1822bc367123271a5e63740035604682fc2b1a2fa31f0109440d602027641695",
-  "url": "https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/download/v1.20.10/DinoServer-Android-v1.20.10.apk"
+  "versionName": "1.20.11",
+  "versionCode": 73,
+  "size": 126362814,
+  "sha256": "4d50992c278c1753e76050e42eb829f0e2326bf071161ff557c26ce66dc534b0",
+  "url": "https://github.com/discordsussy12345-cpu/JPB-DinoServer-Controller/releases/download/v1.20.11/DinoServer-Android-v1.20.11.apk"
 }
